@@ -1,0 +1,2 @@
+# Active topic branches merged onto upstream/main to build the `local` branch.
+# One branch name per line; remove a branch once its upstream PR merges.
